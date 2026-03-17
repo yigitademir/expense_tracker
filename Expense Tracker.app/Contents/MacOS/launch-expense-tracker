@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "/Users/yigitalidemir/Desktop/Programming/personal_projects/expense_tracker"
+./scripts/run-local-app.sh >/dev/null 2>&1 &

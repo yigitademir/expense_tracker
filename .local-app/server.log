@@ -1,0 +1,12 @@
+[2026-03-03 16:20:49] Starting dev server
+NPM_BIN=/Users/yigitalidemir/.nvm/versions/node/v20.18.0/bin/npm
+PATH=/Users/yigitalidemir/.codex/tmp/arg0/codex-arg0R5NUI0:/Users/yigitalidemir/.antigravity/antigravity/bin:/Users/yigitalidemir/.local/bin:/Users/yigitalidemir/.codeium/windsurf/bin:/Users/yigitalidemir/.nvm/versions/node/v20.18.0/bin:/Users/yigitalidemir/anaconda3/bin:/Users/yigitalidemir/anaconda3/condabin:/opt/homebrew/opt/openjdk@17/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.12/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Applications/VMware Fusion.app/Contents/Public:/usr/local/go/bin:/Applications/quarto/bin:/Users/yigitalidemir/Library/Application Support/JetBrains/Toolbox/scripts:/Applications/Codex.app/Contents/Resources
+
+> butce-kontrol@1.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  VITE v6.4.1  ready in 108 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+[2026-03-03 16:20:50] Opened URL with open: http://127.0.0.1:5173

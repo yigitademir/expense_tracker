@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kişisel bütçe kontrol uygulaması — gelir, gider, yatırım ve borçlarınızı takip edin." />
+  <title>Bütçe Kontrol | Finansal Özgürlük</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">₺</span>
+          <h1 class="logo-text">BütçeM</h1>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-page="dashboard" id="nav-dashboard">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Dashboard</span>
+        </button>
+        <button class="nav-item" data-page="income" id="nav-income">
+          <span class="nav-icon">💰</span>
+          <span class="nav-label">Gelir</span>
+        </button>
+        <button class="nav-item" data-page="expense" id="nav-expense">
+          <span class="nav-icon">💸</span>
+          <span class="nav-label">Gider</span>
+        </button>
+        <button class="nav-item" data-page="investment" id="nav-investment">
+          <span class="nav-icon">📈</span>
+          <span class="nav-label">Yatırım</span>
+        </button>
+        <button class="nav-item" data-page="debt" id="nav-debt">
+          <span class="nav-icon">🏦</span>
+          <span class="nav-label">Borçlar</span>
+        </button>
+        <div class="nav-divider"></div>
+        <button class="nav-item" data-page="settings" id="nav-settings">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-label">Ayarlar</span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <p class="footer-text">Finansal Özgürlük Yolunda 🚀</p>
+      </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header id="mobile-header" class="mobile-header">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Menü">☰</button>
+      <span class="mobile-logo">₺ BütçeM</span>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+      <div id="page-container" class="page-container"></div>
+    </main>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div id="modal-container" class="modal-container"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
